@@ -3,16 +3,160 @@
 <html>
 
   <head>
-    <head>
       <img src="Surrey logo banner.png" alt="Banner" width="900" height="300">
       <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
       <h2>Student URN: 6980626</h2>
       <hr>
       <h2 style="font-family:Times New Roman; background-color: #c17158; border: 3px solid #744a3a; padding: 10px; display: inline-block;">
-        <b>Conference paper: Magnets in wind turbines and how extreme temperatures are managed </b>
+        <b>Conference paper: Effects of temperature on permanent magnets in direct-drive wind turbines and a comparison of management strategies </b>
       </h2>
       <hr>
-    </head>
+
+    <!-- Style for tables (Lab H2) -->
+    <style>
+      table {
+        font-family: arial, sans-serif;
+        border-collapse: collapse;
+        width: 30%;
+      }
+
+      td, th {
+        border: 1px solid #dddddd;
+        text-align: left;
+        padding: 8px;
+      }
+
+      tr:nth-child(even) {
+        background-color: #dddddd;
+      }
+    </style>
+
+    <!-- Style for indented paragraphs (Lab H2) -->
+    <style>
+      p.ex1 {
+        margin-left: 250px;
+      }
+    </style>
+
+    <!-- Style for indented paragraphs (Lab H2) -->
+    <style>
+      p.ex1 {
+        margin-left: 250px;
+      }
+    </style>
+  </head>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <style>
+    .mySlides {display:none;}
+  </style>
+
+  <body style="background-color:#FFFFFF;margin-left:50px;">
+
+    <!-- Table of contents (Lab H2) -->
+    <table>
+      <tr>
+        <th><h3>Table of contents</h3></th>
+      </tr>
+      <tr>
+        <td><a href="#Abstract">Abstract</a></td>
+      </tr>
+      <tr>
+        <td><a href="#Introduction">Introduction</a></td>
+      </tr>
+      <tr>
+        <td><a href="#Magnets">How magnets are used in direct-drive wind turbines</a></td>
+      </tr>
+      <tr>
+        <td><a href="#Temperature">The effects of temperature on permanent magnets</a></td>
+      </tr>
+      <tr>
+        <td><a href="#Cooling">Cooling techniques</a></td>
+      </tr>
+      <tr>
+        <td><a href="#Conclusion">Conclusion</a></td>
+      </tr>
+      <tr>
+        <td><a href="#References">References</a></td>
+      </tr>
+    </table>
+
+    <hr>
+    
+    <!-- Abstract (Excluded from word count) -->
+    <h3 id="Abstract">Abstract</h3>
+    <p>
+      This paper examines why management techniques are needed for direct-drive wind turbines, and which technique is better between forced air and direct liquid cooling. Direct-drive wind turbines do not use a gearbox, instead relying on high-torque generators, where copper resistive losses, eddy currents, friction and non-uniform magnetic fields produce heat that weakens and potentially permanently demagnetises neodymium magnets. Forced air cooling is low cost and safer, but efficiency lowers and size increases as the power rating increases, being unsuitable over 4 MW. Conversely, direct liquid cooling pulls heat straight from the copper coils, allowing the magnets to stay below 50 degrees Celsius, enabling more compact, higher energy rated wind turbines. However, it also requires extra maintenance and replacements for the added parts and water coolants run the risk of short-circuiting the turbine if leaks occur, though it has been found they are still more reliable over 30 years than gearbox wind turbines.
+    </p>
+
+    <hr>
+
+    <!-- Introduction (Counted as Introduction_InText) -->
+    <h3 id="Introduction">Introduction</h3>
+    <p id="Introduction_InText">
+      Earth is warming up much faster than expected. Global warming has caused 2016–2025 to be approximately 1.33 degrees Celsius warmer than 1961–1990 in Greater London and is on course to continue pushing back the cold from the north and at altitudes <a href="#ref-kendon">(Kendon et al., 2026, sect. Executive Summary)</a>. Reasons like this are why green energy has become increasingly important to power cities, using wind turbines, hydroelectric dams, solar panels, and more. Many of these rely on magnets to generate their electricity. Magnets, however, are not completely reliable and their efficiency can fluctuate with temperature, which is why ensuring they work at maximum efficiency is important, as wasted renewable energy must be replaced with fossil fuels. In this paper, I will examine why cooling is required inside direct-drive wind turbines and the effectiveness of forced air cooling versus direct liquid cooling.
+    </p>
+
+    <!-- Remaining Body Sections (Counted together as Analysis_InText) -->
+    <div id="Analysis_InText">
+
+      <h3 id="Magnets">How magnets are used in direct-drive wind turbines</h3>
+      <p>
+        Direct-drive wind turbines use no gears, meaning that the generator turns at the same angular speed as the blades. This causes there to be low angular velocity but high torque <a href="#ref-ivanovski">(Ivanovski, 2011, sect. 2)</a>. As power is equal to rotational speed multiplied by torque, a wind turbine must have a very high torque for high electrical output <a href="#ref-ivanovski">(Ivanovski, 2011, sect. 2)</a>. To achieve this, a very large diameter is needed for the generator with a large number of magnets <a href="#ref-ivanovski">(Ivanovski, 2011, sect. 2)</a>. In general, the Radial Flux Permanent Magnet (RFPM) design is used, where magnets are arranged on the outside of the spinning rotor at the centre of the generator, with a small air gap between the copper coil that is embedded in static iron sheets around it, allowing the performance of the generator to be maximised <a href="#ref-ivanovski">(Ivanovski, 2011)</a>. This allows the magnetic flux to travel radially, from inside to outside, and the spinning causes the magnetic flux to change over time, generating electrical energy <a href="#ref-ivanovski">(Ivanovski, 2011, sect. 5)</a>.
+      </p>
+
+      <h3 id="Temperature">The effects of temperature on permanent magnets</h3>
+      <p>
+        In direct-drive wind turbines, energy is lost as heat instead of turning into electricity, due to the electrical resistance of the copper wires, with the heat generated found with the formula P = I<sup>2</sup>R with P as the power wasted as heat, I as the current and R as the resistance. This heat from the copper wire heats the magnets, along with the heat generated from friction, eddy currents induced inside the magnets and nearby conductive materials by changing magnetic fields, and the extra losses and heat due to the multiple magnets causing the magnetic field generated to not be fully uniform. As these neodymium magnets heat up, their magnetic field weakens, reducing the torque they generate and therefore the electricity generated in the stationary copper coils. This means that more current must be pulled through the copper coils to keep power constant, generating more heat <a href="#ref-polinder">(Polinder et al., 2013)</a>. High temperatures can also leave the magnets vulnerable to opposing magnetic fields, risking permanent demagnetisation <a href="#ref-li">(Li et al., 2021)</a>.
+      </p>
+
+      <h3 id="Cooling">Cooling techniques</h3>
+      <p>
+        The main techniques used in these turbines are forced air cooling and direct liquid cooling. Using air is cheap to maintain and safe but is noisy and is not efficient at moving heat compared to coolant liquids. Direct liquid cooling has much better efficiency at moving heat due to its higher specific heat capacity and thermal conductivity <a href="#ref-taras">(Taras et al., 2022)</a>. According to <a href="#ref-polikarpova">Polikarpova et al. (2015)</a>, air cooling struggles at high electrical load densities and power ratings over 4 MW, requiring very high airflow and large fans. Direct liquid cooling circulates coolants through tubes inside the copper wire coils, pulling heat straight from the main heat source. This allows them to keep the magnets below 50 degrees Celsius <a href="#ref-polikarpova">(Polikarpova et al., 2015)</a>.
+      </p>
+      <p>
+        This cooling allows more current to be pushed through the copper coils, as the excess heat can be taken away, resulting in more torque and enabling a smaller generator for a given power rating <a href="#ref-taras">(Taras et al., 2022;</a> <a href="#ref-polikarpova">Polikarpova et al., 2015)</a>.
+      </p>
+      <p>
+        However, liquid cooling introduces some trade-offs, such as maintenance-heavy parts for water systems, including deionisation equipment, filters and heat exchangers. Moreover, <a href="#ref-polikarpova">Polikarpova et al. (2015)</a> finds that some equipment will need annual maintenance and replacement while other parts will create weak spots for sealing and corrosion build up. Furthermore, water freezes at 0 degrees Celsius, making it expand in the pipes in cold/offshore conditions, causing leaks and short-circuiting. These problems can be offset by adding antifreezes but at the cost of slightly lower performance and still risks short-circuiting if it does leak. Instead, non-conductive oils are used as an alternative as they do not short circuit.
+      </p>
+      <p>
+        While these problems can make direct liquid cooling sound impractical, <a href="#ref-polikarpova">Polikarpova et al. (2015)</a> finds that direct liquid cooled, direct-drive wind turbines are still more reliable than gearbox wind turbines over 30 years. <a href="#ref-taras">Taras et al. (2022)</a> notes that turbine designers prefer to use proven, conservative solutions like forced air over newer performance options like liquid cooling, before power ratings force a move to more efficient means like liquid cooling.
+      </p>
+
+      <h3 id="Conclusion">Conclusion</h3>
+      <p>
+        Effective cooling is essential in direct-drive wind turbines, removing the resistive heat produced by copper wires, which would otherwise weaken or demagnetise neodymium magnets. While the simple and conservative forced air method is generally used on lower-power models due to cost and safety, direct liquid cooling is much more efficient and compact when over 4 MW, despite extra maintenance and costs. Overall, direct liquid cooling is generally superior, due to its longer reliability and higher efficiency, allowing more sustainable energy to be generated.
+      </p>
+
+    </div>
+
+    <hr>
+
+    <!-- References (Alphabetical order, excluded from word count) -->
+    <h3 id="References">References</h3>
+    <p id="ref-ivanovski">
+      Ivanovski, Z. (2011). Direct-drive wind turbines. <i>International Journal of Scientific &amp; Engineering Research</i>, [online] 2(10). Available at: <a href="https://scispace.com/pdf/direct-drive-wind-turbines-2he0wyqdqk.pdf">https://scispace.com/pdf/direct-drive-wind-turbines-2he0wyqdqk.pdf</a> [Accessed 1 Nov. 2026].
+    </p>
+    <p id="ref-kendon">
+      Kendon, M., Doherty, A., Hollis, D., Carlisle, E., Packman, S., Rayner, N., Berthou, S., Barker, L., Turner, S., Hannaford, J., Jevrejeva, S., Matthews, A., Williams, J., Marshall, A. and Sparks, T. (2026). State of the UK Climate in 2025. <i>International Journal of Climatology</i>, [online] 46(S1). Available at: <a href="https://doi.org/10.1002/joc.70470">doi:10.1002/joc.70470</a>.
+    </p>
+    <p id="ref-li">
+      <!-- Paste your full Harvard reference and link for Li et al. (2021) here -->
+    </p>
+    <p id="ref-polikarpova">
+      Polikarpova, M., Ponomarev, P., Röyttä, P., Semken, S., Alexandrova, Y. and Pyrhönen, J. (2015). Direct liquid cooling for an outer-rotor direct-drive permanent-magnet synchronous generator for wind farm applications. <i>IET Electric Power Applications</i>, 9(8), pp.523–532. Available at: <a href="https://doi.org/10.1049/iet-epa.2014.0342">doi:10.1049/iet-epa.2014.0342</a>.
+    </p>
+    <p id="ref-polinder">
+      Polinder, H., Ferreira, J.A., Jensen, B.B., Abrahamsen, A.B., Atallah, K. and McMahon, R.A. (2013). Trends in wind turbine generator systems. <i>IEEE Journal of Emerging and Selected Topics in Power Electronics</i>, [online] 1(3), pp.174–185. Available at: <a href="https://doi.org/10.1109/jestpe.2013.2280428">doi:10.1109/jestpe.2013.2280428</a>.
+    </p>
+    <p id="ref-taras">
+      Taras, P., Nilifard, R., Zhu, Z.-Q. and Azar, Z. (2022). Cooling techniques in direct-drive generators for wind power application. <i>Energies</i>, [online] 15(16), p.5986. Available at: <a href="https://doi.org/10.3390/en15165986">doi:10.3390/en15165986</a>.
+    </p>
+
+    <hr>
+
   </head>
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
